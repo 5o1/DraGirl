@@ -1,6 +1,6 @@
-# dragirl
+# DraGirl
 
-dragirl is the Codex side of [DraTamer](https://github.com/5o1/DraTamer), a workflow in which Claude delegates work to Codex and verifies the results. Codex reviews the task brief before executing it and can ask Claude to resolve material problems.
+DraGirl is the Codex side of [DraTamer](https://github.com/5o1/DraTamer), a workflow in which Claude delegates work to Codex and verifies the results. Codex reviews the task brief before executing it and can ask Claude to resolve material problems.
 
 ## How it works
 
@@ -15,9 +15,9 @@ See [the skill](skills/dragirl/SKILL.md) for the full instructions.
 Clone the repository and link the skill into Codex's user-level skills directory.
 
 ```bash
-git clone https://github.com/5o1/dragirl.git
+git clone https://github.com/5o1/DraGirl.git
 mkdir -p ~/.agents/skills
-ln -s "$PWD/dragirl/skills/dragirl" ~/.agents/skills/dragirl
+ln -s "$PWD/DraGirl/skills/dragirl" ~/.agents/skills/dragirl
 ```
 
 Put the following line at the start of each DraTamer task brief and resume ruling sent to Codex.
