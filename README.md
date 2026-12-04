@@ -1,5 +1,7 @@
 # DraGirl
 
+![A white-haired dragon girl carrying a stack of books in a sunlit library](assets/illustration.png)
+
 DraGirl is the Codex side of [DraTamer](https://github.com/5o1/DraTamer), a workflow in which Claude delegates work to Codex and verifies the results. Codex reviews the task brief before executing it and can ask Claude to resolve material problems.
 
 ## How it works
